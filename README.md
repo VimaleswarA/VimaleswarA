@@ -25,7 +25,7 @@
 
 ## 👋 About Me
 
-I'm Vimaleswar A, an AI & ML Engineer with a BS-MS degree in Electrical Engineering and Computer Science (Major) and Data Science Engineering (Minor) from **Indian Institute of Science Education and Research (IISER) Bhopal**.
+I'm Vimaleswar A, an AI & ML Engineer with a BS-MS degree in Electrical Engineering and Computer Science (Major) and Data Science and Engineering (Minor) from **Indian Institute of Science Education and Research (IISER) Bhopal**.
 
 My work focuses on Artificial Intelligence (AI), Generative AI, Natural Language Processing (NLP), Large Language Models (LLMs), and AI Agents. I am particularly interested in building intelligent AI agents and conversational systems, LLM evaluation, prompt engineering, fine-tuning, model optimization, and developing efficient AI-powered applications.
 
