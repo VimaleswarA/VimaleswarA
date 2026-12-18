@@ -127,8 +127,9 @@ Performed exploratory data analysis, feature engineering, and model comparison o
 <h2 align="center">🤖 Watch My AI Agent Evolve</h2>
 <p align="center"><i>From Machine Learning to Autonomous Intelligence.</i></p>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/VimaleswarA/VimaleswarA/output/ai-agent-evolution.gif?v=3"
-       width="750" alt="AI Agent Evolution Animation" />
+  <img src="https://raw.githubusercontent.com/VimaleswarA/VimaleswarA/output/ai-agent-evolution.gif?v=20261218"
+       width="750"
+       alt="AI Agent Evolution Animation" />
 </div>
 <p align="center">🧠 LLMs &nbsp; · &nbsp; 💬 NLP &nbsp; · &nbsp; 🔗 RAG &nbsp; · &nbsp; ⚙️ Fine-Tuning &nbsp; · &nbsp; 🤖 AI Agents</p>
 
