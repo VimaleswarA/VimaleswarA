@@ -127,7 +127,7 @@ Performed exploratory data analysis, feature engineering, and model comparison o
 <h2 align="center">🤖 Watch My AI Agent Evolve</h2>
 <p align="center"><i>From Machine Learning to Autonomous Intelligence.</i></p>
 <div align="center">
-  <img src="https://raw.githubusercontent.com/VimaleswarA/VimaleswarA/output/ai-agent-evolution.gif?v=20261218"
+  <img src="https://raw.githubusercontent.com/VimaleswarA/VimaleswarA/output/ai-agent-evolution-v3.gif"
        width="750"
        alt="AI Agent Evolution Animation" />
 </div>
