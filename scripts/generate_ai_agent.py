@@ -99,9 +99,23 @@ def make_frame(si,fi):
     d.line((W-28,28,W-62,28),fill=(42,76,110),width=2); d.line((W-28,28,W-28,62),fill=(42,76,110),width=2)
     return im
 
-frames=[]
+frames = []
+
 for s in range(5):
-    for f in range(8): frames.append(make_frame(s,f))
-    for _ in range(5): frames.append(make_frame(s,7))
-frames[0].save("ai-agent-evolution.gif",save_all=True,append_images=frames[1:],duration=100,loop=0,optimize=True,disposal=2)
-print("Created corrected ai-agent-evolution.gif")
+    for f in range(8):
+        frames.append(make_frame(s, f))
+
+    for _ in range(5):
+        frames.append(make_frame(s, 7))
+
+frames[0].save(
+    "ai-agent-evolution-v3.gif",
+    save_all=True,
+    append_images=frames[1:],
+    duration=100,
+    loop=0,
+    optimize=True,
+    disposal=2
+)
+
+print("Created corrected ai-agent-evolution-v3.gif")
