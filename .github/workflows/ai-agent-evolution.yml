@@ -1,0 +1,41 @@
+name: Build AI Agent Evolution GIF
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate_ai_agent.py"
+      - ".github/workflows/ai-agent-evolution.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pillow
+        run: pip install Pillow
+
+      - name: Generate animation
+        run: |
+          mkdir -p public
+          cd public
+          python ../scripts/generate_ai_agent.py
+
+      - name: Publish GIF to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: public
+          force_orphan: true
